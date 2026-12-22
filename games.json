@@ -21,6 +21,15 @@
       "app_user_model_id": "39EA002F.Hermia_n746a19ndrrjg!Game",
       "versions": ["uwp"]
     },
+    {
+      "fingerprint": "hell_is_us",
+      "app_user_model_id": "BigbenInteractiveSA.HellisUs_tqjv3vrxr8ppw!AppHellisUsShipping",
+      "driver_app": ["HellIsUs-WinGDK-Shipping.exe"],
+      "versions": ["*"],
+      "overrides": {
+        "DLSS_Override_No_OPS": "0"
+      }
+    },
 
     {
       "fingerprint": "marvels_spiderman_remastered",
